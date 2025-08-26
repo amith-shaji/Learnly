@@ -17,6 +17,19 @@ yarn-error.log*
 .env.test.local
 .env.production.local
 
-# Miscellaneous
+# OS files
 .DS_Store
+Thumbs.db
+
+# VSCode settings folder (optional)
 .vscode/
+
+# Ignore models folder or specific large model files inside it
+models/
+# or, if you want to track the folder but ignore specific large files:
+# models/*.pt
+# models/*.bin
+
+# Ignore package-lock.json or yarn.lock if you want (optional)
+# package-lock.json
+# yarn.lock
